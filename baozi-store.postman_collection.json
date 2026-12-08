@@ -1,0 +1,93 @@
+{
+  "info": {
+    "name": "Baozi Store API - Nicolas Soares (RU 5474714)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Criar Cliente (POST /clientes)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"NicolasSoares5474714\",\n  \"clienteDesde\": \"2026-12-08\"\n}"
+        },
+        "url": {"raw": "http://localhost:8080/clientes", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["clientes"]}
+      }
+    },
+    {
+      "name": "2. Criar Produto (POST /produtos)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Baozi Tradicional de Carne Suína\",\n  \"preco\": 12.50,\n  \"estoque\": true\n}"
+        },
+        "url": {"raw": "http://localhost:8080/produtos", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["produtos"]}
+      }
+    },
+    {
+      "name": "3. Criar Pedido (POST /pedidos)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"clienteId\": 1,\n  \"produtoId\": 1,\n  \"quantidade\": 5\n}"
+        },
+        "url": {"raw": "http://localhost:8080/pedidos", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["pedidos"]}
+      }
+    },
+    {
+      "name": "4. Listar Clientes (GET /clientes)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/clientes", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["clientes"]}
+      }
+    },
+    {
+      "name": "5. Listar Produtos (GET /produtos)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/produtos", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["produtos"]}
+      }
+    },
+    {
+      "name": "6. Listar Pedidos (GET /pedidos)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/pedidos", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["pedidos"]}
+      }
+    },
+    {
+      "name": "7. Consultar Cliente por ID (GET /clientes/1)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/clientes/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["clientes", "1"]}
+      }
+    },
+    {
+      "name": "8. Consultar Produto por ID (GET /produtos/1)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/produtos/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["produtos", "1"]}
+      }
+    },
+    {
+      "name": "9. Consultar Pedido por ID (GET /pedidos/1)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/pedidos/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["pedidos", "1"]}
+      }
+    },
+    {
+      "name": "10. Apagar Pedido por ID (DELETE /pedidos/1)",
+      "request": {
+        "method": "DELETE",
+        "url": {"raw": "http://localhost:8080/pedidos/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["pedidos", "1"]}
+      }
+    }
+  ]
+}
